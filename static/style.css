@@ -1,9 +1,0 @@
-.video-js .vjs-big-play-button{
-  top:50% !important;
-  left: 50% !important;
-  margin-left: -1.5em;
-  margin-top: -0.75em;
-}
-.vjs-button > .vjs-icon-placeholder:before{
-  line-height: 1.9;
-}
